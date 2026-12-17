@@ -70,9 +70,20 @@
     border-bottom: none;
   }
   
+  section a {
+    color: #074473;
+    text-decoration: none;
+    font-weight: 500;
+  }
+
   section a:hover {
     color: #09427b;
     text-decoration: underline;
+  }
+
+  section .role {
+    color: #828282;
+    margin: 0 0 0.5em 0;
   }
   
   section span {
@@ -122,6 +133,9 @@
     padding: 1.3em 6rem;
     border: 1px dotted #fff;
   }
+  button:disabled {
+    cursor: wait;
+  }
 
   footer {
       display: flex;
@@ -160,9 +174,10 @@
     }  
     img {
       width: auto;
+      max-width: 200px;
       float: left;
       margin-right: 20px;
-    }  
+    }
     section {
       padding: 20px;
       margin-bottom: 35px;
