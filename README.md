@@ -4,7 +4,7 @@
 
 A JavaScript demo that joins a spacecraft roster with biographical summaries from Wikipedia.
 
-[![People in Space homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/bf85e342d9e8867324977ae8ba4236f391b25b3c/docs/previews/People-In-Space.jpg)](https://keoramets.github.io/People-In-Space/)
+[![People in Space homepage](https://raw.githubusercontent.com/keoramets/julius-portfolio-website/main/docs/previews/People-In-Space.jpg)](https://keoramets.github.io/People-In-Space/)
 
 ## Try it
 
